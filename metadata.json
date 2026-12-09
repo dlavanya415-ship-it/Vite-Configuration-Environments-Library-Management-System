@@ -1,0 +1,6 @@
+{
+  "name": "Athenaeum Library Management System",
+  "description": "A modular vanilla JavaScript, HTML5, and CSS3 Library Management System built with Vite and Vitest, showcasing environment configuration, build optimization, asset processing, input validation, and non-crashing diagnostic error logging.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

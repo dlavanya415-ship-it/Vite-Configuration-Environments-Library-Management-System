@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" fill="none" role="img" aria-label="Athenaeum Library Emblem">
+  <rect x="4" y="4" width="56" height="56" rx="12" fill="#183B56" />
+  <path d="M16 44V26C16 17.163 23.163 10 32 10C40.837 10 48 17.163 48 26V44" stroke="#E8E4D9" stroke-width="2.2" stroke-linecap="round" />
+  <path d="M20 42.5C24 40.5 28.5 40.5 32 42.5C35.5 40.5 40 40.5 44 42.5V24.5C40 22.5 35.5 22.5 32 24.5C28.5 22.5 24 22.5 20 24.5V42.5Z" fill="#FAF9F6" stroke="#183B56" stroke-width="1.5" stroke-linejoin="round" />
+  <line x1="32" y1="24.5" x2="32" y2="42.5" stroke="#183B56" stroke-width="1.8" />
+  <line x1="23.5" y1="29" x2="29" y2="29" stroke="#183B56" stroke-width="1.4" stroke-linecap="round" />
+  <line x1="23.5" y1="33.5" x2="29" y2="33.5" stroke="#183B56" stroke-width="1.4" stroke-linecap="round" />
+  <line x1="35" y1="29" x2="40.5" y2="29" stroke="#183B56" stroke-width="1.4" stroke-linecap="round" />
+  <line x1="35" y1="33.5" x2="40.5" y2="33.5" stroke="#183B56" stroke-width="1.4" stroke-linecap="round" />
+  <line x1="14" y1="48" x2="50" y2="48" stroke="#D9A05B" stroke-width="2.4" stroke-linecap="round" />
+</svg>

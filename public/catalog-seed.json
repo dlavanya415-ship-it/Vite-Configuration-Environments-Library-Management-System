@@ -1,0 +1,134 @@
+[
+  {
+    "id": "bk-101",
+    "title": "Structure and Interpretation of Computer Programs",
+    "author": "Harold Abelson, Gerald Jay Sussman",
+    "section": "Computer Science",
+    "year": 1996,
+    "copies": 6,
+    "availableCopies": 4,
+    "callNumber": "QA76.6 .A24",
+    "isbn": "978-0-262-51087-5"
+  },
+  {
+    "id": "bk-102",
+    "title": "Designing Data-Intensive Applications",
+    "author": "Martin Kleppmann",
+    "section": "Computer Science",
+    "year": 2017,
+    "copies": 5,
+    "availableCopies": 2,
+    "callNumber": "QA76.9 .D35",
+    "isbn": "978-1-449-37332-0"
+  },
+  {
+    "id": "bk-103",
+    "title": "The Art of Doing Science and Engineering",
+    "author": "Richard W. Hamming",
+    "section": "Computer Science",
+    "year": 2020,
+    "copies": 4,
+    "availableCopies": 0,
+    "callNumber": "Q180 .H28",
+    "isbn": "978-1-732-26517-2"
+  },
+  {
+    "id": "bk-104",
+    "title": "Invisible Cities",
+    "author": "Italo Calvino",
+    "section": "Literature",
+    "year": 1972,
+    "copies": 7,
+    "availableCopies": 5,
+    "callNumber": "PQ4809 .A45",
+    "isbn": "978-0-156-45380-6"
+  },
+  {
+    "id": "bk-105",
+    "title": "Ficciones",
+    "author": "Jorge Luis Borges",
+    "section": "Literature",
+    "year": 1944,
+    "copies": 4,
+    "availableCopies": 3,
+    "callNumber": "PQ7797 .B635",
+    "isbn": "978-0-802-13030-3"
+  },
+  {
+    "id": "bk-106",
+    "title": "The Library of Babel",
+    "author": "Jorge Luis Borges",
+    "section": "Literature",
+    "year": 1941,
+    "copies": 3,
+    "availableCopies": 1,
+    "callNumber": "PQ7797 .B64",
+    "isbn": "978-1-567-92123-6"
+  },
+  {
+    "id": "bk-107",
+    "title": "A Pattern Language: Towns, Buildings, Construction",
+    "author": "Christopher Alexander",
+    "section": "Architecture",
+    "year": 1977,
+    "copies": 4,
+    "availableCopies": 4,
+    "callNumber": "NA2520 .A37",
+    "isbn": "978-0-195-01919-3"
+  },
+  {
+    "id": "bk-108",
+    "title": "The Architecture of Happiness",
+    "author": "Alain de Botton",
+    "section": "Architecture",
+    "year": 2006,
+    "copies": 3,
+    "availableCopies": 2,
+    "callNumber": "NA2500 .D43",
+    "isbn": "978-0-679-43728-4"
+  },
+  {
+    "id": "bk-109",
+    "title": "The Silk Roads: A New History of the World",
+    "author": "Peter Frankopan",
+    "section": "History",
+    "year": 2015,
+    "copies": 6,
+    "availableCopies": 3,
+    "callNumber": "DS33.1 .F73",
+    "isbn": "978-1-101-94632-9"
+  },
+  {
+    "id": "bk-110",
+    "title": "The Guns of August",
+    "author": "Barbara W. Tuchman",
+    "section": "History",
+    "year": 1962,
+    "copies": 4,
+    "availableCopies": 4,
+    "callNumber": "D530 .T8",
+    "isbn": "978-0-345-47609-8"
+  },
+  {
+    "id": "bk-111",
+    "title": "The Structure of Scientific Revolutions",
+    "author": "Thomas S. Kuhn",
+    "section": "Science",
+    "year": 1962,
+    "copies": 5,
+    "availableCopies": 2,
+    "callNumber": "Q175 .K95",
+    "isbn": "978-0-226-45812-0"
+  },
+  {
+    "id": "bk-112",
+    "title": "Gödel, Escher, Bach: An Eternal Golden Braid",
+    "author": "Douglas R. Hofstadter",
+    "section": "Science",
+    "year": 1979,
+    "copies": 5,
+    "availableCopies": 1,
+    "callNumber": "QA9.8 .H63",
+    "isbn": "978-0-465-02656-2"
+  }
+]
